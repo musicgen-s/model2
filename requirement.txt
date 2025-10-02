@@ -1,0 +1,8 @@
+!pip install googletrans==4.0.0-rc1
+from googletrans import Translator
+text = "A futuristic city at sunset in anime"
+dest_lang = "hi"
+translator = Translator()
+translated = translator.translate(text, dest=dest_lang).text
+with open("translated.txt", "w") as f:
+f.write(translated)
